@@ -9,3 +9,4 @@ router.get("/health", acquireController.health);
 router.post("/data", acquireController.createData);
 
 module.exports = router;
+ 

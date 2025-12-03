@@ -29,4 +29,4 @@ app.listen(PORT, async () => {
     console.error("[ACQUIRE] Error al conectar con MongoDB:", err);
     process.exit(1);
   }
-});
+}); 

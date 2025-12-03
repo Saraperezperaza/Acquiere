@@ -9,7 +9,7 @@ const PreparedSampleSchema = new Schema({
     type: [Number],
     required: true
   },
-
+ 
   featureCount: {
     type: Number,
     required: true

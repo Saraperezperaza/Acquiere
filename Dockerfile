@@ -18,3 +18,4 @@ EXPOSE 3001
 
 # Comando de arranque
 CMD ["node", "server.js"]
+ 

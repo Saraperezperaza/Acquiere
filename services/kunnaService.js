@@ -12,7 +12,7 @@ async function fetchKunna(timeStart, timeEnd) {
 
   const headers = {
     "Content-Type": "application/json"
-  };
+  }; 
 
   const body = {
     time_start: timeStart.toISOString(),
